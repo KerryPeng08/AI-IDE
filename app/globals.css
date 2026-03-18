@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+  background: linear-gradient(150deg, #f4f7ff 0%, #fdf8ef 100%);
+  color: #1b2230;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: min(920px, 100%);
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(18, 38, 63, 0.12);
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+.toolbar {
+  margin: 16px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.toolbar label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: #2458ff;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 2px dashed #c9d5ff;
+  border-radius: 14px;
+  touch-action: none;
+}
+
+.result {
+  margin-top: 16px;
+  border-top: 1px solid #edf1f8;
+  padding-top: 12px;
+}
+
+.result h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.error {
+  color: #b00020;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+}
